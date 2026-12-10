@@ -23,11 +23,11 @@ Duane M. Saylor wrote software for Model 1, 3 and 4(P). This can be found via th
 - CLK3    -  For Model III, Model 4 and 4P under LDOS 5.x.x
 - CLK4    -  For Model 4 and 4P under TRSDOS 6.x and LS-DOS 6.x
 
-For model 1 see here:
+For model 1 see:
 [SmartWatch sw for model 1](https://www.planetemu.net/rom/tandy-radio-shack-trs-80-model-1/smart-watch-1987-dwayne-saylor-cmd)\
-For model 3 see here:
+For model 3 see:
 [SmartWatch sw for model 3](https://www.planetemu.net/rom/tandy-radio-shack-trs-80-model-3/smart-watch-1987-dwayne-saylor-a-cmd)\
-For model 4(P) see here: 
+For model 4(P) see: 
 [SmartWatch sw for model 4](https://www.planetemu.net/rom/tandy-radio-shack-trs-80-model-4/smart-watch-19xx-dwayne-saylor-cmd)
 ***
 
