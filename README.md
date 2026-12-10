@@ -173,7 +173,7 @@ When the board is correctly seated, a first power test can be done. Without flop
 - Then use CLK2 T to copy time and date from the clock to the system. Now TIME and DATE should respond with the previously set values.
 - When all correct, power down the computer and close the cabinet.
 
-The picture shows a close up of a board mounted that has the EEPROM solderen to the board, and has the DS1315 in a socket.
+The picture shows a close up of a board mounted that has the EEPROM soldered to the board, and has the DS1315 in a socket.
 Top view gives the impression that the board might create a short circuit with U19. That is not the case. You can insert a piece of paper without any trouble.
 
 ***
@@ -191,15 +191,22 @@ Furthermore the oscillator of the clock can be stopped, which saves battery powe
 ***
 ### Copy file to image file for use with Gotek
 
-Using the TRS80GP emulator, the CLK4/CMD file can be copied to an .hfe image file.
-- Copy the CLK2.CMD file the folder where trs80gp is stored
+Using the TRS80GP emulator, the CLK2/CMD file can be copied to an .hfe image file for the Model II.
+- Copy the CLK2.CMD file to the folder where trs80gp is stored
 - create a USB stick with LS-DOS system image file in .hfe format.
 - Start the emulator in Model II model with frehd and hx options: trs80gp -m2 -frehd -hx
 - load the LS-DOS system disk image on the USB stick in drive :0. (Do not use the TRS80GP internal LS-DOS system disk image)
 - Load the TRS80GP internal LS-DOS util disk image in drive :1. This disk contains the IMPORT2/CMD program
-- Type: Import2 clk2.cmd clk2/cmd
+- On the command line on the Model II type: Import2 CLK2.CMD CLK2/CMD
 - The file will be copied to the LS-DOS system disk.
 - Type DIR to verify
+
+To have LS-DOS automatically run CLK4/CMD, do the following
+- Type: AUTO CLK2/CMD 
+- 
+- 
+ 
+
 - Close the emulator. This will update the LS-DOS system disk image file on the USB stick. The CLK2/CMD file in now in the image file ready for use with a Gotek.
 
 ***
