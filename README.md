@@ -203,10 +203,9 @@ Using the TRS80GP emulator, the CLK2/CMD file can be copied to an .hfe image fil
 
 To have LS-DOS automatically run CLK4/CMD, do the following
 - Type: AUTO CLK2/CMD 
-- 
-- 
- 
+- Check by typing: AUTO ?
 
+Finally
 - Close the emulator. This will update the LS-DOS system disk image file on the USB stick. The CLK2/CMD file in now in the image file ready for use with a Gotek.
 
 ***
